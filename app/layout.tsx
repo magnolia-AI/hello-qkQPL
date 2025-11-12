@@ -4,8 +4,8 @@ import { Toaster } from "@/components/ui/toaster"
 import { ThemeProvider } from '@/components/theme-provider'
 
 export const metadata: Metadata = {
-  title: 'Next.js Template',
-  description: 'A customizable template built with Next.js and Tailwind CSS',
+  title: 'd4rk Chocolate | Premium Dark Chocolate',
+  description: 'Experience the finest dark chocolate crafted with passion and precision. Indulge in our premium chocolate collection.',
   icons: {
     icon: '/favicon.ico',
   },
